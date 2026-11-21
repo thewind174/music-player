@@ -6,4 +6,10 @@ import { Component } from "@angular/core";
   styleUrl: "./slide-bar.css",
   templateUrl: "./slide-bar.html",
 })
-export class SlideBar {}
+export class SlideBar {
+  toggleSlideBar() {
+
+    return
+  }
+
+}

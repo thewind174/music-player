@@ -3,11 +3,14 @@
     width: 7vw;
     box-sizing: border-box;
     padding: 1vh 1em;
-    background-color: none;
+    /*background-color: none;*/
     border-style: solid;
     border-width: 3px;
     border-radius: 10px;
     border-color: blueviolet;
+    position: sticky;
+    top: 0;
+    align-self: start;
 
 }
 
@@ -19,6 +22,7 @@
 
 #slidebar>ul>li:first-child {
     text-align: center;
+    margin-bottom: 1vh;
 }
 
 #slidebar a,
@@ -30,4 +34,41 @@
     display: flex;
     align-items: center;
     gap: 1em;
+}
+
+#slidebar svg {
+    flex-shrink: 0;
+    fill: white;
+}
+
+/*Tecnicamente aqui tambien pondríamos el SVG de los drowbottons si es que tuvieramos unos*/
+#slidebar a span {
+    flex-grow: 1;
+}
+
+#slidebar a:hover {
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 10px;
+    border-color: blueviolet;
+}
+
+#toggle-button {
+    margin-left: auto;
+    padding: 1em;
+    border: none;
+    border-radius: .5em;
+    background: none;
+    cursor: pointer;
+
+    svg {
+        transition: rotate 150ms ease;
+    }
+}
+
+#toggle-button:hover {
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 10px;
+    border-color: blueviolet;
 }
