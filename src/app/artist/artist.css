@@ -1,3 +1,23 @@
-#div-artist{
+#div-artist {
+    width: 15.2vw;
+    height: 20vh;
+
+
     background-color: none;
+    border-style: solid;
+    border-width: 3px;
+    border-radius: 10px;
+    border-color: blueviolet;
+}
+
+#div-artist img {
+    width: 15vw;
+    height: 15vh;
+    border-radius: 10px;
+}
+
+#div-artist {
+    text-align: center;
+    font-size: 2em;
+    color: white;
 }
