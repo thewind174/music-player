@@ -1,7 +1,11 @@
-import { Component } from "@angular/core";
-
-import { ARTIST } from './data';
+import { Component, Input } from "@angular/core";
 import { getEventListeners } from "events";
+
+interface Artists {
+  id: string,
+  name: string,
+  img: string
+}
 
 @Component({
   imports: [],
@@ -10,9 +14,10 @@ import { getEventListeners } from "events";
   templateUrl: "./artist.html",
 })
 export class Artist {
-  firstArtist = ARTIST[0]
-  onClikArtist() {
+  @Input({}) artist?: Artists | undefined;
+
+  /*onClikArtist() {
     let index = Math.floor(Math.random() * ARTIST.length);
     this.firstArtist = ARTIST[index]
-  }
+  }*/
 }

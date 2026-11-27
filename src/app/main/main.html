@@ -1,3 +1,5 @@
 <main>
-    <app-artist/>
+    @for(artists of list_artist; track artists.id){
+    <app-artist [artist]="artists" />
+    }
 </main>

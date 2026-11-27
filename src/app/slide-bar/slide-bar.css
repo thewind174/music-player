@@ -53,6 +53,10 @@
     border-color: blueviolet;
 }
 
+.rotate svg:last-child {
+    rotate: 180deg;
+}
+
 #toggle-button {
     margin-left: auto;
     padding: 1em;
