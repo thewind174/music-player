@@ -11,11 +11,21 @@
     position: sticky;
     top: 0;
     align-self: start;
+    transition: 300ms ease-in-out;
+    overflow: hidden;
+    /*Esto de aqui es lo que nos ayuda a solo mostrar los iconos*/
+    text-wrap: nowrap;
+}
 
+/*Basicamente esta clase, junto con la ayuda del metodo, es la que hace que el SIDEbar se vuelva de 60 px*/
+#slidebar.close {
+    padding: 5px;
+    width: 70px;
 }
 
 #slidebar ul {
     list-style: none;
+    /* Quita el estilo de las listas*/
     margin: 0;
     padding: 0;
 }
@@ -25,8 +35,7 @@
     margin-bottom: 1vh;
 }
 
-#slidebar a,
-#slidebar .logo {
+#slidebar a {
     border-radius: .5em;
     padding: .85em;
     text-decoration: none;
@@ -44,11 +53,12 @@
 /*Tecnicamente aqui tambien pondríamos el SVG de los drowbottons si es que tuvieramos unos*/
 #slidebar a span {
     flex-grow: 1;
+    margin-left: 5px;
 }
 
 #slidebar a:hover {
     border-style: solid;
-    border-width: 1px;
+    border-width: 3px;
     border-radius: 10px;
     border-color: blueviolet;
 }
@@ -72,7 +82,44 @@
 
 #toggle-button:hover {
     border-style: solid;
-    border-width: 1px;
+    border-width: 3px;
     border-radius: 10px;
     border-color: blueviolet;
+}
+
+@media(max-width:800px) {
+    #slidebar {
+        height: 60px;
+        width: 95%;
+        padding: 0;
+        position: fixed;
+        top: unset;
+        bottom: 3px;
+
+        >ul {
+            padding: 0;
+            display: grid;
+            grid-auto-columns: 60px;
+            grid-auto-flow: column;
+            align-items: center;
+            overflow-x: scroll;
+        }
+
+        ul li {
+            height: 100%;
+            margin-left: 60px;
+        }
+
+        ul a {
+            width: 60px;
+            height: 60px;
+            padding: 0;
+            justify-content: center;
+        }
+
+        ul li span,
+        ul li:first-child {
+            display: none;
+        }
+    }
 }

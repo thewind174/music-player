@@ -17,3 +17,16 @@ app-root {
     'slide main main'
     'slide footer footer';
 }
+
+@media(max-width:800px) {
+  app-root {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 10% 40% 30% 20%;
+    grid-template-areas:
+      'header'
+      'main'
+      'footer'
+      'slide';
+  }
+}

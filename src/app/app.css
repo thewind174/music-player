@@ -13,3 +13,11 @@ app-main {
 app-footer {
     grid-area: footer;
 }
+
+@media(max-width:800px) {
+    app-main {
+        grid-area: main;
+        padding: 2em 1em 60px 1em;
+    }
+
+}

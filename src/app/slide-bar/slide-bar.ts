@@ -12,8 +12,8 @@ export class SlideBar {
   @ViewChild('toggle_button') button?: ElementRef;
 
   modifyClasses() {
-    console.log(this.button?.nativeElement);
     this.button?.nativeElement.classList.toggle('rotate');
+    this.nav?.nativeElement.classList.toggle('close');
   }
 
 }
