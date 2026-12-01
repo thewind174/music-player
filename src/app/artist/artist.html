@@ -1,6 +1,13 @@
-<div id="div-artist">
-    <img [src]="artist?.img" [alt]="artist?.name" />
-    <div>
-        {{artist?.name}}
+<div class="container">
+    <div class="card">
+        @for(artist of artists; track artist.id){
+        <article class="article">
+            <img [src]="artist?.img" [alt]="artist?.name" />
+            <div class="data">
+                <h2 class="title">{{artist?.name}}</h2>
+                <a href="#" class="button">See Tracks</a>
+            </div>
+        </article>
+        }
     </div>
 </div>
