@@ -1,0 +1,7 @@
+<div class="container">
+    <div class="card">
+        @for(artist of list_artists; track artist.id){
+        <app-artists [artist]="artist"></app-artists>
+        }
+    </div>
+</div>

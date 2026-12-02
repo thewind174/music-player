@@ -1,0 +1,30 @@
+.container {
+    display: grid;
+    place-items: center;
+    margin-inline: 1.5rem;
+    padding-block: 5rem;
+}
+
+.container .card {
+    display: grid;
+    row-gap: 3.5rem;
+}
+
+@media screen and (min-width:340px) {
+    .container {
+        margin-inline: 1rem;
+    }
+}
+
+@media screen and (min-width:768px) {
+    .container .card {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 1.5rem;
+    }
+}
+
+@media screen and (min-width:1120px) {
+    .container .card {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

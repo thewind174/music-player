@@ -1,13 +1,11 @@
 import { Component } from "@angular/core";
-import { Artist } from "../artist/artist";
-import { ARTIST } from "./data";
+import { MyArtists } from "../my-artists/my-artists";
 @Component({
-  imports: [Artist],
+  imports: [MyArtists],
   selector: "app-main",
   styleUrl: "./main.css",
   templateUrl: "./main.html",
 })
 
 export class Main {
-  list_artist = ARTIST
 }

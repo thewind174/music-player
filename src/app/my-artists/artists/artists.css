@@ -1,16 +1,4 @@
-.container {
-    display: grid;
-    place-items: center;
-    margin-inline: 1.5rem;
-    padding-block: 5rem;
-}
-
-.container .card {
-    display: grid;
-    row-gap: 3.5rem;
-}
-
-.card .article {
+.article {
     position: relative;
     overflow: hidden;
 }
@@ -75,8 +63,6 @@
     animation: remove-data 1s forwards;
 }
 
-
-
 @keyframes show-data {
     50% {
         transform: translateY(-10rem);
@@ -120,10 +106,6 @@
 }
 
 @media screen and (min-width:340px) {
-    .container {
-        margin-inline: 1rem;
-    }
-
     .article {
         margin-left: auto;
         margin-right: auto;
@@ -139,25 +121,13 @@
     }
 }
 
-@media screen and (min-width:768px) {
-    .container .card {
-        grid-template-columns: repeat(2, 1fr);
-        column-gap: 1.5rem;
-    }
-}
-
 @media screen and (min-width:1120px) {
-    .container .card {
-        grid-template-columns: repeat(3, 1fr);
-    }
-
-    .card img {
+    .article img {
         width: 348px;
     }
 
-    .card .data {
+    .article .data {
         width: 316px;
         padding-inline: 2.5rem;
     }
-
 }
