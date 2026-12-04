@@ -1,4 +1,4 @@
-import { Component } from "@angular/core";
+import { Component, Input } from "@angular/core";
 import { MyArtists } from "../my-artists/my-artists";
 @Component({
   imports: [MyArtists],
@@ -8,4 +8,5 @@ import { MyArtists } from "../my-artists/my-artists";
 })
 
 export class Main {
+  @Input({ required: true }) selectedPage!: number;
 }

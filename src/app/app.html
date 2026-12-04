@@ -1,5 +1,5 @@
-<app-main></app-main>
-<app-slide-bar></app-slide-bar>
+<app-main [selectedPage]="actualPage"></app-main>
+<app-slide-bar (pageOutput)="changePage($event)"></app-slide-bar>
 <!--
 <app-main></app-main>
 <app-footer></app-footer>

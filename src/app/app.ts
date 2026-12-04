@@ -4,12 +4,17 @@ import { SlideBar } from './slide-bar/slide-bar';
 import { Main } from './main/main';
 import { Footer } from './footer/footer';
 @Component({
-  imports: [HeaderComponent, SlideBar, Main, Footer],
+  imports: [SlideBar, Main],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
 })
 
 export class App {
+  actualPage = 0;
   protected readonly title = signal('music-player');
+
+  changePage(page: number) {
+    this.actualPage = page;
+  }
 }

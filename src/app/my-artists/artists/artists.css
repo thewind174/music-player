@@ -33,6 +33,22 @@
     margin-bottom: .75rem;
 }
 
+.article .title:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.article .data_artist {
+    margin-bottom: 0;
+}
+
+.article .data_year {
+    margin-top: 0;
+}
+
+/*
+Si le quite el botton, es decir el see tracks, tecnicamente ya no seria necesario sus CSS
+*/
 .article .button {
     color: white;
     text-decoration: none;

@@ -1,7 +1,15 @@
+{{setList()}}
+
 <div class="container">
     <div class="card">
-        @for(artist of list_artists; track artist.id){
+        @if(selectedPage == 0){
+        @for(artist of list; track artist.id){
         <app-artists [artist]="artist"></app-artists>
+        }
+        }@else{
+        @for(album of list;track album.id){
+        <app-albums [album]="album" />
+        }
         }
     </div>
 </div>
