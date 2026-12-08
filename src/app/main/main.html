@@ -1,3 +1,8 @@
 <main>
-    <app-my-artists [selectedPage]="selectedPage"></app-my-artists>
+    @if(selectedPage === 0 || selectedPage ===1){
+    <app-my-artists [selectedPage]="selectedPage" />
+    }@else if(selectedPage === 2) {
+    <app-list-music />
+    }
+
 </main>

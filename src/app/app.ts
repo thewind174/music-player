@@ -16,5 +16,6 @@ export class App {
 
   changePage(page: number) {
     this.actualPage = page;
+    console.log(this.actualPage);
   }
 }

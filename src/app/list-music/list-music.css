@@ -1,0 +1,39 @@
+.container {
+    place-items: center;
+}
+
+.div-list-music {
+    width: 50vw;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+ul li {
+    border-style: solid;
+    border-radius: 5px;
+    border-color: blueviolet;
+    font-size: 24px;
+}
+
+ul li span {
+    margin-left: 8vw;
+}
+
+.pause-button,
+.pause-button svg {
+    display: none;
+    overflow: hidden;
+}
+
+ul li * {
+    display: inline;
+}
+
+ul li button {
+    background: none;
+    border-style: none;
+}
