@@ -1,9 +1,11 @@
 .container {
-    place-items: center;
+   place-items: center;
 }
 
 .div-list-music {
-    width: 50vw;
+    width: 75vw;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 ul {
@@ -20,7 +22,15 @@ ul li {
 }
 
 ul li span {
-    margin-left: 8vw;
+    display: inline;
+}
+
+.span-button{
+    
+}
+
+.span-text{
+
 }
 
 .pause-button,
@@ -28,11 +38,6 @@ ul li span {
     display: none;
     overflow: hidden;
 }
-
-ul li * {
-    display: inline;
-}
-
 ul li button {
     background: none;
     border-style: none;
