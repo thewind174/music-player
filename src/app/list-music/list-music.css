@@ -1,5 +1,5 @@
 .container {
-   place-items: center;
+    place-items: center;
 }
 
 .div-list-music {
@@ -18,26 +18,49 @@ ul li {
     border-style: solid;
     border-radius: 5px;
     border-color: blueviolet;
-    font-size: 24px;
+    font-size: 28px;
+    height: 60px;
 }
 
 ul li span {
-    display: inline;
+    display: inline-block;
 }
 
-.span-button{
-    
+.span-button {
+    position: relative;
+    margin-left: 20px;
+    height: 100%;
 }
 
-.span-text{
-
+.span-text {
+    margin-left: 12vw;
+    margin-top: 10px;
 }
 
-.pause-button,
-.pause-button svg {
+button svg {
+    position: absolute;
+    top: -5px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.hidden {
     display: none;
-    overflow: hidden;
 }
+
+#span-album,
+#span-artist {
+    cursor: pointer;
+}
+
+
+#span-album:hover,
+#span-artist:hover {
+    text-decoration: underline;
+}
+
 ul li button {
     background: none;
     border-style: none;

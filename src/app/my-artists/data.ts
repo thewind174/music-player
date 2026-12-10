@@ -11,8 +11,8 @@ export const ARTIST = [
     },
     {
         id: "3",
-        name: "Bring Me The Horizon",
-        img: "images/BMTH.webp"
+        name: "Band-Maid",
+        img: "images/band_maid.jpg"
     }, {
         id: "4",
         name: "Papa Roach",
